@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "apps": {
+    "com.appfactory.wordsearch": {
+      "ads_enabled": false,
+      "banner_enabled": true,
+      "interstitial_enabled": true,
+      "rewarded_enabled": true,
+      "interstitial_cooldown_sec": 180,
+      "disable_for_versions": ["1.0.0"],
+      "banner_ad_unit_id": "ca-app-pub-6619703909423414/4509432399",
+      "interstitial_ad_unit_id": "ca-app-pub-6619703909423414/5630942372",
+      "rewarded_ad_unit_id": "ca-app-pub-6619703909423414/4202522662"
+    }
+  }
+}
