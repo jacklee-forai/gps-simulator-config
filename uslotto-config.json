@@ -1,6 +1,6 @@
 {
   "latestVersionCode": 4,
   "minimumVersionCode": 1,
-  "adsEnabled": true,
+  "adsEnabled": false,
   "note": "Set adsEnabled to true when ready to turn on AdMob + Liftoff ads after closed testing."
 }
