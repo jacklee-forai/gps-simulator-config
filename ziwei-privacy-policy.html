@@ -1,104 +1,192 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>紫微斗數命盤｜隱私權政策</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #243746;
-      --muted: #5f6f79;
-      --paper: #fffaf4;
-      --card: #ffffff;
-      --accent: #bd654d;
-      --line: #eadfd4;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-      line-height: 1.8;
-    }
-    main {
-      width: min(760px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 36px 0 56px;
-    }
-    header, section {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 24px;
-      margin-bottom: 16px;
-    }
-    h1 { margin: 0 0 8px; font-size: 1.8rem; }
-    h2 { margin: 0 0 10px; font-size: 1.2rem; }
-    p { margin: 8px 0; }
-    ul { margin: 8px 0; padding-left: 1.4rem; }
-    .meta { color: var(--muted); font-size: .95rem; }
-    a { color: var(--accent); }
-    footer { color: var(--muted); font-size: .9rem; text-align: center; padding-top: 8px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#152a43">
+<title>紫微斗數命盤 · Purple Star · Privacy Policy</title>
+<style>
+:root { color-scheme:light; --ink:#152a43; --muted:#536479; --paper:#f7f8fa; --line:#dce1e7; --gold:#79613a; }
+* {box-sizing:border-box} body {margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans CJK TC","Noto Sans CJK JP","Microsoft JhengHei",sans-serif;line-height:1.85}
+main {width:min(800px,calc(100% - 32px));margin:auto;padding:24px 0 48px}
+nav {display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px} nav a {display:flex;align-items:center;min-height:48px;padding:8px 16px;border:1px solid var(--line);border-radius:24px;text-decoration:none;background:#fff} nav a[aria-current="true"] {background:var(--ink);color:#fff}
+header,section {background:white;border:1px solid var(--line);border-radius:20px;padding:clamp(18px,4vw,28px);margin-bottom:16px}
+h1 {font-size:clamp(1.4rem,5vw,2rem);line-height:1.4;margin:0 0 10px} h2 {font-size:1.2rem;margin:0 0 12px} p {margin:0 0 14px;overflow-wrap:anywhere} p:last-child{margin-bottom:0}
+a{color:var(--gold);text-underline-offset:3px} a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.meta{font-size:.9rem;color:var(--muted)} footer{font-size:.85rem;color:var(--muted);text-align:center}[hidden]{display:none!important}
+</style>
 </head>
-<body>
-  <main>
-    <header>
-      <h1>紫微斗數命盤｜隱私權政策</h1>
-      <p class="meta">最後更新日期：2026 年 11 月 23 日（AI 功能 v0.3.54）</p>
-      <p>「紫微斗數命盤」（以下稱「本 App」）重視使用者的隱私。本政策說明本 App 如何處理資料。</p>
-    </header>
-
-    <section>
-      <h2>一、資料由誰負責</h2>
-      <p>本 App 由 Jack Lee 維護。若對隱私或資料處理有疑問，請聯絡：<a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a>。</p>
-    </section>
-
-    <section>
-      <h2>二、本 App 可能保存的資料</h2>
-      <p>為了建立與顯示命盤，本 App 可能在裝置本機保存使用者主動輸入或建立的資料，例如：</p>
-      <ul>
-        <li>命盤名稱或姓名</li>
-        <li>性別</li>
-        <li>國曆出生日期、出生時間</li>
-        <li>由上述資料計算出的命盤、運限與解讀結果</li>
-        <li>使用者在 App 內的顯示或操作設定</li>
-      </ul>
-      <p>命盤資料主要儲存在使用者自己的裝置上。本 App 不要求使用者建立帳號，也不提供命盤自動雲端同步。AI 功能會使用 Firebase 匿名身分識別來控管使用次數，不需要使用者輸入帳號密碼。</p><p>使用者自行產生的 AI 解盤報告、聊天內容、摘要及草稿保存在裝置本機；可以在 App 內查看、刪除或匯出備份。備份為未加密的 JSON 檔案，請妥善保管。</p>
-    </section>
-
-    <section>
-      <h2>三、排盤與解讀</h2>
-      <p>本 App 的紫微斗數<strong>排盤</strong>與原有白話解讀由 App 內建的固定規則在本機計算；新的選擇性「AI 智慧解盤」功能，會在使用者首次明確同意、獲得獎勵廣告資格後，使用 Google Gemini 依已計算命盤提供傳統命理文字解讀。Gemini 不負責重新計算命盤。</p><p>AI 呼叫時會將<strong>必要的結構化十二宮資料、星曜、四化、相關運限、使用者問題及必要的近期對話與較早摘要</strong>送往 Google 雲端服務。App 不主動傳送姓名或原始出生日期／時間，但命盤、提問與匿名識別仍可能構成個人資料。使用者自行寫入提問的個人資訊會隨問題傳送，請避免輸入不必要的姓名、聯絡資訊或出生資料。使用者可以拒絕或在設定撤回同意，之後不再啟動新的 AI 傳送；原有離線排盤保持可用。</p><p>為了驗證獎勵廣告、控制每天使用次數及排程背景任務，部分命盤片段、提問、聊天摘要、請求編號、匿名識別及成本資訊會暫存於 Firebase/Google Cloud 後端。結果由使用者領取、保存於手機並確認收件後，伺服器會清除相關問題與解讀內容。未領取的完成結果最多保留 180 天、失敗請求最多保留 30 天；已收件、取消及過期狀態紀錄最多保留 7 天，廣告防重交易紀錄最多保留 90 天，每日用量計數保留 45 天，週期預算保留彙總計數。到期內容透過定期排程分批清理，實際刪除時間可能受服務狀態影響。</p>
-      <p>排盤與解讀內容僅供個人研究與參考，不構成醫療、投資、法律或其他專業建議。</p>
-    </section>
-
-    <section>
-      <h2>四、廣告與第三方服務</h2>
-      <p>AI 智慧解盤與 AI 問答也需使用者自願觀看獎勵廣告（可與原有功能共用廣告單元，但獎勵用途分開）；獎勵由 Google AdMob 伺服器簽章驗證，未取得獎勵不啟動有費用的 AI 解讀。本 App 使用 Google Mobile Ads 提供獎勵廣告、插頁廣告與應用程式開啟廣告。獎勵廣告可由使用者選擇觀看，以解鎖所選時間的命盤與分析；插頁廣告可能在使用者進入流月等自然頁面切換時顯示。應用程式開啟廣告可能於啟動 App 的載入畫面顯示，也可能在使用者離開 App 一段時間後返回前景時顯示；廣告未準備好、載入失敗或不符合顯示間隔時會略過，不會因等待廣告而無限期阻擋進入 App。廣告載入與播放需要網路連線。</p>
-      <p>廣告服務商可能依其政策處理裝置資訊、廣告識別碼、IP 位址、診斷資料與廣告互動資料，以提供、衡量及防止濫用廣告服務。</p>
-      <p>Google 的隱私權政策請參閱：<a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
-    </section>
-
-    <section>
-      <h2>五、裝置權限</h2>
-      <p>本 App 僅使用排盤、保存命盤與顯示解讀所需功能，不會要求與這些功能無關的裝置權限。</p>
-    </section>
-
-    <section>
-      <h2>六、資料刪除</h2>
-      <p>使用者可以在 App 內刪除已保存的命盤，也可獨立刪除 AI 解盤與問答紀錄。刪除命盤時可自行選擇是否保留既有 AI 歷史，預設保留。解除安裝 App 通常也會移除儲存在該 App 私有空間內的資料；本 App 已關閉 Android 自動備份及一般裝置轉移備份；重新安裝或換手機時不會自動還原命盤，請注意資料可能無法復原。</p>
-      <p>如需詢問資料處理方式，請寄信至 <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a>。</p>
-    </section>
-
-    <section>
-      <h2>七、政策更新</h2>
-      <p>若本 App 的資料處理方式或服務內容有重大變更，我們會更新本頁的內容與更新日期。更新後繼續使用本 App，即表示你已閱讀更新後的政策。</p>
-    </section>
-
-    <footer>紫微斗數命盤（Ziwei）｜目前主要提供台灣地區使用者</footer>
-  </main>
-</body>
-</html>
+<body><main id="policy">
+<nav aria-label="Language / 語言 / 言語"><a href="?lang=zh#policy" data-lang="zh">繁體中文</a><a href="?lang=en#policy" data-lang="en">English</a><a href="?lang=ja#policy" data-lang="ja">日本語</a></nav>
+<article id="zh" lang="zh-Hant">
+<header>
+<h1>紫微斗數命盤｜隱私權政策</h1>
+<p class="meta">最後更新日期: 2026-12-06 · v0.4.0</p>
+<p>「紫微斗數命盤」重視你的隱私。本政策說明 App 如何處理資料。</p>
+</header>
+<section id="zh-controller">
+<h2>一、資料由誰負責</h2>
+<p>本 App 由 Jack Lee 維護。若對隱私或資料處理有疑問，請聯絡 <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a>。</p>
+</section>
+<section id="zh-local-data">
+<h2>二、本 App 可能保存的資料</h2>
+<p>為了建立與顯示命盤，本 App 可能在裝置本機保存使用者主動輸入或建立的命盤名稱或姓名、性別、國曆出生日期、出生時間，以及由上述資料計算出的命盤、運限與解讀結果。</p>
+<p>本機也會保存顯示與操作設定，例如語言、主命盤、每日提醒時間與開關、提醒提示狀態、查看紀錄與連續查看天數，以及首次啟動是否已完成的狀態。這些設定用於提供相應功能，不新增跨 App 追蹤。</p>
+<p>命盤資料主要儲存在使用者自己的裝置上。本 App 不要求建立帳號，也不提供命盤自動雲端同步。AI 功能會使用 Firebase 匿名身分識別來控管使用次數，不需要輸入帳號密碼。</p>
+<p>使用者自行產生的 AI 解盤報告、聊天內容、摘要及草稿保存在裝置本機，可以在 App 內查看、刪除或匯出備份。備份為未加密的 JSON 檔案，請妥善保管。</p>
+</section>
+<section id="zh-readings">
+<h2>三、排盤與解讀</h2>
+<p>紫微斗數排盤與原有白話解讀由 App 內建的固定規則在本機計算。選擇性的 AI 解盤功能會在使用者首次明確同意、獲得獎勵廣告資格後，使用 Google Gemini 依已計算命盤提供傳統命理文字解讀。Gemini 不負責重新計算命盤。</p>
+<p>AI 呼叫時，必要的結構化十二宮資料、星曜、四化、相關運限、使用者問題，以及必要的近期對話與較早摘要會送往 Google 雲端服務。App 不主動傳送姓名或原始出生日期／時間，但命盤、提問與匿名識別仍可能構成個人資料。</p>
+<p>自行寫入提問的個人資訊會隨問題傳送，請避免輸入不必要的姓名、聯絡資訊或出生資料。可以拒絕或在設定撤回同意，之後不再啟動新的 AI 傳送；先前已送出的任務仍可能完成。原有離線排盤保持可用。</p>
+<p>為了驗證獎勵廣告、控制每天使用次數及排程背景任務，部分命盤片段、提問、聊天摘要、請求編號、匿名識別及成本資訊會暫存於 Firebase／Google Cloud 後端。結果由使用者領取、保存於手機並確認收件後，伺服器會清除相關問題與解讀內容。</p>
+<p>未領取的完成結果最多保留 180 天，失敗請求最多保留 30 天；已收件、取消及過期狀態紀錄最多保留 7 天，廣告防重交易紀錄最多保留 90 天，每日用量計數保留 45 天，週期預算保留彙總計數。到期內容透過定期排程分批清理，實際刪除時間可能受服務狀態影響。</p>
+<p>排盤與解讀內容僅供個人研究與參考，不構成醫療、投資、法律或其他專業建議。</p>
+</section>
+<section id="zh-ads">
+<h2>四、廣告與第三方服務</h2>
+<p>AI 解盤與 AI 問答需自願觀看獎勵廣告，每天合計最多 10 次。AI 與原有功能可共用廣告單元，但獎勵用途分開；獎勵由 Google AdMob 伺服器簽章驗證，未取得獎勵不啟動有費用的 AI 解讀。</p>
+<p>本 App 使用 Google Mobile Ads 提供獎勵廣告、插頁廣告與應用程式開啟廣告。可選擇觀看獎勵廣告，解鎖所選時間的命盤與分析；插頁廣告可能在進入流月等自然頁面切換時顯示。</p>
+<p>首次啟動會略過應用程式開啟廣告。之後可能在啟動 App 的載入畫面，或離開一段時間後返回前景時顯示。廣告未準備好、載入失敗或不符合顯示間隔時會略過，不會因等待廣告而無限期阻擋進入 App。廣告載入與播放需要網路。</p>
+<p>廣告服務商可能依其政策處理裝置資訊、廣告識別碼、IP 位址、診斷資料與廣告互動資料，以提供、衡量及防止濫用廣告服務。Google 隱私權政策：<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>。</p>
+</section>
+<section id="zh-permissions">
+<h2>五、裝置權限</h2>
+<p>本 App 僅使用排盤、保存命盤、顯示解讀與使用者選擇的功能所需權限。開啟每日提醒時會要求通知權限；可以拒絕，並在設定關閉提醒。每日提醒在本機排程，不會因開啟提醒而額外傳送命盤或問題到 AI。</p>
+</section>
+<section id="zh-deletion">
+<h2>六、資料刪除</h2>
+<p>可以在 App 內刪除已保存的命盤，也可獨立刪除 AI 解盤與問答紀錄。刪除命盤時，可選擇是否保留既有 AI 歷史，預設保留。</p>
+<p>解除安裝 App 通常也會移除儲存在 App 私有空間內的資料。本 App 已關閉 Android 自動備份及一般裝置轉移備份，重新安裝或換手機時不會自動還原命盤，資料可能無法復原。自行匯出的備份檔需由使用者自行保管或刪除。</p>
+<p>如需詢問資料處理方式，請寄信至 <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a>。</p>
+</section>
+<section id="zh-reports">
+<h2>七、AI 回覆檢舉與審查</h2>
+<p>可以在 AI 聊天回答、十二宮總評或各宮分析旁，選擇「檢舉這段 AI 回覆」。檢舉不需要觀看廣告，也不消耗 AI 解盤額度。送出前會顯示將回報的內容供確認。</p>
+<p>檢舉會將所選 AI 回覆片段（最多 1,200 字）、理由、自願填寫的補充說明（最多 300 字）、匿名使用者識別與對應回答編號送至 Firebase 後端，供開發者審查、改善內容安全及篩選措施。不會自動附上整張命盤、姓名或原始出生日期；若回覆本身包含個人資訊，仍可能包含在確認送出的片段中。</p>
+<p>檢舉內容僅限開發者管理後台存取，每位匿名使用者每天最多提交 20 筆。回報內容預計在 90 天內定期清理；如服務故障可能延後。可透過上述聯絡信箱詢問或請求處理相關資料。</p>
+</section>
+<section id="zh-updates">
+<h2>八、政策更新</h2>
+<p>資料處理方式或服務內容有重大變更時，我們會更新本頁內容與日期。更新後繼續使用 App，即表示你已閱讀更新後的政策。</p>
+</section>
+</article>
+<article id="en" lang="en">
+<header>
+<h1>Purple Star Chart | Privacy Policy</h1>
+<p class="meta">Last updated: 2026-12-06 · v0.4.0</p>
+<p>Purple Star Chart respects your privacy. This policy explains how the app handles data.</p>
+</header>
+<section id="en-controller">
+<h2>1. Who is responsible for your data</h2>
+<p>This app is maintained by Jack Lee. For questions about privacy or data handling, contact <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a>.</p>
+</section>
+<section id="en-local-data">
+<h2>2. Data the app may store</h2>
+<p>To create and display charts, the app may store chart names or names, gender, Gregorian birth dates, birth times, and the charts, timing cycles and readings calculated from those details on your device. These details are entered or created by you.</p>
+<p>Local settings may include language, primary chart, daily reminder time and preference, reminder-prompt state, check-in dates and streaks, and whether the first launch has been completed. These settings support the corresponding features and do not introduce cross-app tracking.</p>
+<p>Chart data is primarily stored on your own device. The app does not require you to create an account and does not automatically synchronize charts to the cloud. AI features use Firebase anonymous identification to manage usage limits; you do not enter an account name or password.</p>
+<p>AI reports, conversations, summaries and drafts you generate are stored locally. You can view, delete or export them in the app. Backups are unencrypted JSON files; keep them securely.</p>
+</section>
+<section id="en-readings">
+<h2>3. Chart calculation and AI readings</h2>
+<p>Chart calculation and the original offline explanations use fixed rules built into the app and run on your device. Optional AI readings use Google Gemini to interpret an already calculated chart after your explicit initial consent and verification of rewarded-ad eligibility. Gemini does not recalculate the chart.</p>
+<p>AI requests send necessary structured data about the twelve palaces, stars, transformations, relevant timing cycles, your question, and relevant recent conversation and older summaries to Google cloud services. The app does not proactively send your name or raw birth date or time, but chart data, questions and anonymous identifiers may still constitute personal data.</p>
+<p>Personal information you type into a question is sent with that question. Avoid including unnecessary names, contact details or birth information. You may decline or withdraw consent in Settings to stop new AI submissions. Requests already submitted may still finish. Offline chart features remain available.</p>
+<p>To verify rewarded ads, enforce daily usage limits and schedule background work, parts of chart data, questions, conversation summaries, request IDs, anonymous identifiers and cost information are temporarily stored in the Firebase / Google Cloud backend. Once you retrieve the result, save it to your device and acknowledge receipt, the server clears the related question and reading content.</p>
+<p>Completed results that have not been retrieved are kept for up to 180 days; failed requests for up to 30 days; and acknowledged, cancelled and expired status records for up to 7 days. Ad transaction records used to prevent duplicate rewards are kept for up to 90 days, daily usage counters for 45 days, and budget-cycle records as aggregate counters. Scheduled cleanup removes expired records in batches; service conditions may affect the actual deletion time.</p>
+<p>Charts and readings are for personal exploration and reference. They are not medical, investment, legal or other professional advice.</p>
+</section>
+<section id="en-ads">
+<h2>4. Advertising and third-party services</h2>
+<p>AI reports and questions require voluntarily watching a rewarded ad, with a combined limit of 10 per day. AI and existing features may share an ad unit while using separate reward purposes. Google AdMob server signatures verify the reward; a billable AI reading does not start without the reward.</p>
+<p>The app uses Google Mobile Ads for rewarded, interstitial and app-open ads. You may choose to watch rewarded ads to unlock charts and analyses for selected periods. Interstitial ads may appear during natural transitions, such as opening a monthly chart.</p>
+<p>App-open ads are skipped on the first launch. On later launches, they may appear on the loading screen or after returning to the app following time away. Ads are skipped when unavailable, when loading fails or when display-spacing rules are not met. Waiting for an ad does not indefinitely block access to the app. Loading and playing ads requires internet access.</p>
+<p>Ad providers may process device information, advertising identifiers, IP addresses, diagnostics and ad-interaction data under their policies to provide, measure and prevent abuse of advertising services. Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+</section>
+<section id="en-permissions">
+<h2>5. Device permissions</h2>
+<p>The app uses permissions needed for chart calculation, storage, readings and features you choose. Enabling daily reminders requests notification permission. You may decline or disable reminders in Settings. Reminders are scheduled locally; enabling them does not send additional charts or questions to AI.</p>
+</section>
+<section id="en-deletion">
+<h2>6. Deleting data</h2>
+<p>You can delete saved charts in the app and separately delete AI reports and conversations. When deleting a chart, you can choose whether to retain its AI history; the default is to keep it.</p>
+<p>Uninstalling the app generally removes data stored in its private storage. Android automatic backup and ordinary device-transfer backup are disabled for this app. Charts are not automatically restored after reinstalling or changing phones, and data may be unrecoverable. You are responsible for keeping or deleting any backup files you export.</p>
+<p>For questions about data handling, email <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a>.</p>
+</section>
+<section id="en-reports">
+<h2>7. Reporting and reviewing AI content</h2>
+<p>You can report an AI chat answer, the overall twelve-palace assessment or an individual palace analysis using the report action next to it. Reporting does not require an ad or consume an AI reading allowance. The content to be reported is shown for confirmation before submission.</p>
+<p>A report sends the selected AI excerpt (up to 1,200 characters), reason, optional additional explanation (up to 300 characters), anonymous user identifier and answer ID to the Firebase backend for developer review and improvements to content safety and filtering. It does not automatically attach your entire chart, name or raw birth date. Personal information already present in the excerpt may still be included in the text you confirm and submit.</p>
+<p>Report content is accessible only through the developer administration backend. Each anonymous user may submit up to 20 reports per day. Reports are scheduled for cleanup within 90 days, though service failures may delay deletion. Contact the email above for questions or requests relating to these records.</p>
+</section>
+<section id="en-updates">
+<h2>8. Policy updates</h2>
+<p>If data handling or services materially change, we will update this page and its date. Continuing to use the app after an update indicates that you have read the updated policy.</p>
+</section>
+</article>
+<article id="ja" lang="ja">
+<header>
+<h1>紫微斗数命盤｜プライバシーポリシー</h1>
+<p class="meta">最終更新日: 2026-12-06 · v0.4.0</p>
+<p>「紫微斗数命盤」はプライバシーを大切にしています。本ポリシーでは、アプリによるデータの取り扱いを説明します。</p>
+</header>
+<section id="ja-controller">
+<h2>1. データの管理者</h2>
+<p>本アプリは Jack Lee が管理しています。プライバシーやデータの取り扱いに関するお問い合わせは、<a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a> までご連絡ください。</p>
+</section>
+<section id="ja-local-data">
+<h2>2. アプリが保存するデータ</h2>
+<p>命盤の作成・表示のため、ユーザーが入力・作成した命盤名または名前、性別、西暦の生年月日、出生時刻、およびそれらから計算した命盤・運限・解説結果を端末内に保存することがあります。</p>
+<p>言語、メイン命盤、毎日の通知時刻と有効・無効、通知案内の表示状態、確認日と連続確認日数、初回起動が完了したかどうかなどの設定も端末内に保存します。各機能の提供に使用し、新たなアプリ間追跡は行いません。</p>
+<p>命盤データは主にユーザー自身の端末に保存されます。アカウントの作成は不要で、命盤の自動クラウド同期は行いません。AI機能では利用回数の管理に Firebase の匿名識別を使用し、ユーザー名やパスワードの入力は不要です。</p>
+<p>作成したAI鑑定レポート、会話、要約、下書きは端末内に保存され、アプリ内で閲覧・削除・バックアップの書き出しができます。バックアップは暗号化されていない JSON ファイルのため、大切に保管してください。</p>
+</section>
+<section id="ja-readings">
+<h2>3. 命盤の計算とAI鑑定</h2>
+<p>紫微斗数の命盤と従来のオフライン解説は、アプリ内の固定ルールに基づき端末上で計算します。任意のAI鑑定は、初回の明確な同意とリワード広告の資格確認後に、計算済みの命盤を Google Gemini が伝統的な命理の文章として解説します。Gemini が命盤を再計算することはありません。</p>
+<p>AIへのリクエストでは、必要な十二宮・星曜・四化・関連する運限の構造化データ、質問、必要な最近の会話と過去の要約を Google のクラウドサービスへ送信します。名前や元の生年月日・出生時刻をアプリが自動的に送ることはありませんが、命盤・質問・匿名識別子も個人データに該当する場合があります。</p>
+<p>質問に入力した個人情報は質問と一緒に送信されます。不要な名前・連絡先・出生情報の入力は避けてください。同意を拒否したり、設定で撤回したりすると、新しいAI送信は行われません。送信済みの処理は完了する場合があります。オフライン命盤機能は引き続き利用できます。</p>
+<p>リワード広告の検証、1日の利用回数の管理、バックグラウンド処理の実行のため、命盤の一部、質問、会話要約、リクエスト番号、匿名識別子、コスト情報を Firebase／Google Cloud のバックエンドに一時保存します。結果を受け取り、端末へ保存して受領確認を送信した後、サーバーは関連する質問・鑑定本文を削除します。</p>
+<p>未受領の完了結果は最大180日、失敗したリクエストは最大30日、受領済み・キャンセル・期限切れの状態記録は最大7日保存します。広告報酬の重複防止用取引記録は最大90日、日別の利用回数は45日保存し、予算期間については集計値を保持します。期限が過ぎたデータは定期処理で順次削除しますが、サービスの稼働状況により実際の削除時刻が変わることがあります。</p>
+<p>命盤・鑑定内容は個人的な研究や参考のためのもので、医療・投資・法律その他の専門的助言ではありません。</p>
+</section>
+<section id="ja-ads">
+<h2>4. 広告と第三者サービス</h2>
+<p>AI鑑定・質問は任意のリワード広告視聴が必要で、合計1日最大10回です。AIと既存機能で広告ユニットを共用する場合も、報酬の用途は区別されます。Google AdMob のサーバー署名で報酬を検証し、報酬の取得前に課金対象のAI鑑定を開始しません。</p>
+<p>Google Mobile Ads のリワード広告・インタースティシャル広告・アプリ起動時広告を使用します。リワード広告を視聴すると、選択した時期の命盤や分析を解放できます。流月命盤を開く際など、自然な画面切り替え時にインタースティシャル広告を表示することがあります。</p>
+<p>初回起動ではアプリ起動時広告を表示しません。以後の起動時の読み込み画面や、一定時間離れた後の復帰時に表示する場合があります。広告の準備未完了、読み込み失敗、表示間隔の条件を満たさない場合はスキップし、広告待ちによってアプリへのアクセスを無期限に妨げることはありません。広告の読み込み・再生にはインターネット接続が必要です。</p>
+<p>広告事業者は、広告サービスの提供・測定・不正利用防止のため、自社のポリシーに従って端末情報、広告識別子、IPアドレス、診断情報、広告操作データを処理することがあります。Google プライバシーポリシー：<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>。</p>
+</section>
+<section id="ja-permissions">
+<h2>5. 端末の権限</h2>
+<p>命盤の計算・保存・解説、およびユーザーが選択した機能に必要な権限のみを使用します。毎日のリマインダーを有効にする際は通知権限を求めます。拒否したり、設定で通知を無効にしたりできます。通知は端末内で予約され、通知を有効にしても命盤や質問が追加でAIに送信されることはありません。</p>
+</section>
+<section id="ja-deletion">
+<h2>6. データの削除</h2>
+<p>保存済みの命盤はアプリ内で削除でき、AI鑑定・相談履歴も個別に削除できます。命盤削除時にはAI履歴を残すか選択でき、初期設定では保持されます。</p>
+<p>アプリをアンインストールすると、通常はアプリの専用領域に保存されたデータも削除されます。本アプリは Android の自動バックアップと通常の端末移行バックアップを無効にしているため、再インストールや機種変更時に命盤は自動復元されず、復旧できない場合があります。自分で書き出したバックアップファイルは、ご自身で保管・削除してください。</p>
+<p>データの取り扱いに関するお問い合わせは <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a> までご連絡ください。</p>
+</section>
+<section id="ja-reports">
+<h2>7. AI回答の報告と確認</h2>
+<p>AIの会話回答、十二宮の総評、各宮の分析の横から回答を報告できます。報告には広告視聴は不要で、AI鑑定の利用回数も消費しません。送信前に報告内容を表示し、確認できます。</p>
+<p>報告では、選択したAI回答の抜粋（最大1,200文字）、理由、任意の補足（最大300文字）、匿名ユーザー識別子、回答番号を Firebase バックエンドへ送信し、開発者による確認とコンテンツの安全性・フィルタリング改善に使用します。命盤全体、名前、元の生年月日を自動添付することはありません。ただし、回答本文に個人情報が含まれる場合、確認して送信する抜粋にも含まれることがあります。</p>
+<p>報告内容は開発者の管理画面からのみアクセスでき、匿名ユーザー1人につき1日最大20件送信できます。報告は90日以内に定期削除する予定ですが、サービス障害により遅れる場合があります。関連データへのお問い合わせ・ご依頼は、上記メールアドレスへご連絡ください。</p>
+</section>
+<section id="ja-updates">
+<h2>8. ポリシーの更新</h2>
+<p>データの取り扱いやサービス内容に重要な変更がある場合は、本ページと更新日を更新します。更新後もアプリを利用することで、更新されたポリシーを読んだものとみなします。</p>
+</section>
+</article>
+<footer>紫微斗數命盤 · Purple Star Chart · 紫微斗数命盤</footer>
+</main><script>
+(function(){
+ const query = new URLSearchParams(location.search).get('lang');
+ const device = (navigator.language || 'zh').slice(0,2);
+ const lang = ['zh','en','ja'].includes(query) ? query : ['zh','en','ja'].includes(device) ? device : 'en';
+ document.querySelectorAll('article').forEach(function(el){ el.hidden = el.id !== lang; });
+ document.querySelectorAll('[data-lang]').forEach(function(el){ el.setAttribute('aria-current', String(el.dataset.lang === lang)); });
+ document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : lang;
+})();
+</script></body></html>
