@@ -2,7 +2,7 @@
   "schema_version": 1,
   "apps": {
     "com.nekokissa.app": {
-      "ads_enabled": false,
+      "ads_enabled": true,
       "rewarded_enabled": true
     }
   }
