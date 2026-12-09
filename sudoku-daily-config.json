@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "apps": {
+    "com.dailygrid.sudoku": {
+      "ads_enabled": true,
+      "banner_enabled": true,
+      "interstitial_enabled": true,
+      "interstitial_cooldown_sec": 180,
+      "disable_for_versions": [],
+      "banner_ad_unit_id": "",
+      "interstitial_ad_unit_id": ""
+    }
+  }
+}
