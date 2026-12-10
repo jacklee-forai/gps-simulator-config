@@ -3,12 +3,12 @@
   "apps": {
     "com.dailygrid.sudoku": {
       "ads_enabled": true,
-      "banner_enabled": true,
       "interstitial_enabled": true,
+      "rewarded_enabled": true,
       "interstitial_cooldown_sec": 180,
       "disable_for_versions": [],
-      "banner_ad_unit_id": "",
-      "interstitial_ad_unit_id": ""
+      "interstitial_ad_unit_id": "ca-app-pub-6619703909423414/7598642504",
+      "rewarded_ad_unit_id": "ca-app-pub-6619703909423414/2747313068"
     }
   }
 }
