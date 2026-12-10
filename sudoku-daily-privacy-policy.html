@@ -8,9 +8,25 @@
     body { max-width: 760px; margin: 0 auto; padding: 32px 20px; font: 16px/1.8 system-ui, sans-serif; color: #162535; background: #F5F0E6; }
     h1, h2 { line-height: 1.35; color: #1B3A57; }
     .contact { padding: 14px 16px; border-radius: 12px; background: #E8E3D7; }
+    [hidden] { display: none !important; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    nav a { display: inline-block; padding: 7px 12px; border: 1px solid #526879; border-radius: 8px; color: #1B3A57; }
+    nav a[aria-current="true"] { background: #1B3A57; color: white; }
+    a:focus-visible { outline: 2px solid #1B3A57; outline-offset: 3px; }
+    article + article { margin-top: 42px; }
+    article[hidden] + article { margin-top: 0; }
+    a { overflow-wrap: anywhere; }
   </style>
 </head>
 <body>
+  <nav aria-label="Language">
+    <a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+    <a href="#en" hreflang="en" lang="en">English</a>
+    <a href="#ja" hreflang="ja" lang="ja">日本語</a>
+    <a href="#ko" hreflang="ko" lang="ko">한국어</a>
+  </nav>
+<main>
+<article id="zh-Hant" lang="zh-Hant">
   <h1>數獨日課：每日數獨｜隱私權政策</h1>
   <p>最後更新：2026 年 12 月 10 日</p>
 
@@ -22,10 +38,11 @@
 
   <h2>1. 我們收集的資料</h2>
   <p>數獨日課：每日數獨不要求建立帳號，也不要求提供姓名、電子郵件或精確位置。遊戲進度、設定與統計儲存在你的裝置本機，供離線遊戲與恢復進度使用。</p>
-  <p>雲端排行榜預設關閉，你可在排行榜或「聲音與回饋」設定主動啟用。啟用後，Firebase 匿名驗證會產生一組識別碼。公開的每日純解榜會顯示你的暱稱、日期、難度及 0 提示的完局秒數，連勝榜會顯示暱稱、連勝天數及完局數。公開成績在 Firebase 中會與這組識別碼關聯。啟用時也會同步今日已保存的純解成績、待同步紀錄與目前連勝。</p>
+  <p>雲端排行榜預設關閉，你可在排行榜或「遊戲設定」主動啟用。啟用後，Firebase 匿名驗證會產生一組識別碼。公開的每日純解榜會顯示你的暱稱、日期、難度及 0 提示的完局秒數，連勝榜會顯示暱稱、連勝天數及完局數。公開成績在 Firebase 中會與這組識別碼關聯。啟用時也會同步今日已保存的純解成績、待同步紀錄與目前連勝。</p>
 
   <h2>2. 廣告與第三方服務</h2>
-  <p>本 App 提供 Google AdMob 獎勵式影音廣告。你可選擇觀看廣告解鎖本局一鍵快筆，或在免費提示用完後補充提示。開局直接進入棋盤，遊戲畫面不設底部橫幅廣告。當廣告關閉、同意流程判定不可請求廣告，或廣告無法載入時，上述輔助功能可免費使用。</p>
+  <p>本 App 提供 Google AdMob 獎勵式影音廣告。你可選擇觀看廣告解鎖本局一鍵快筆，或在免費提示用完後補充提示。當廣告關閉、同意流程判定不可請求廣告，或廣告無法載入時，上述輔助功能可免費使用。</p>
+  <p>如果啟用 Google AdMob 插頁式廣告，累積完成四局自由練習後，結算時可能顯示一支插頁。累積局數儲存在本機。每日題、三分鐘挑戰與開局時可直接遊玩，遊戲畫面不設底部橫幅廣告。</p>
   <p>啟用 Google AdMob 時，Google Mobile Ads SDK 可能處理廣告請求、裝置或廣告識別碼、診斷資料及廣告互動資料。我們在請求廣告前使用 Google User Messaging Platform（UMP）讀取並依地區呈現適用的隱私選項。Google 要求提供選項時，可在 App 設定的「廣告隱私選項」中調整。</p>
   <p>排行榜使用 Google Firebase（Anonymous Authentication 與 Cloud Firestore），遠端廣告開關透過 GitHub Pages 取得。這些服務的傳輸使用 HTTPS。背景音樂與操作音效都在本機播放，無須麥克風權限。</p>
 
@@ -43,5 +60,108 @@
     <strong>問題、刪除請求與聯絡方式</strong><br>
     Jack｜<a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a>
   </div>
+</article>
+
+<article id="en" lang="en">
+  <h1>Sudoku Daily | Privacy Policy</h1>
+  <p>Last updated: December 10, 2026</p>
+  <p class="contact"><strong>Developer and contact</strong><br>Developer: Jack<br>Email: <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a></p>
+
+  <h2>1. Data we collect</h2>
+  <p>Sudoku Daily does not require you to create an account or provide a name, email address, or precise location. Game progress, settings, and statistics are stored on your device so you can play offline and resume games.</p>
+  <p>The cloud leaderboard is off by default. You can turn it on from the leaderboard or Game Settings. Firebase Anonymous Authentication then creates an identifier. The public Daily no-hint leaderboard shows your nickname, date, difficulty, and completion time in seconds. The streak leaderboard shows your nickname, streak length, and number of completed puzzles. Firebase associates public scores with your identifier. When you opt in, saved no-hint scores for the current day, pending scores, and your current streak also sync.</p>
+
+  <h2>2. Advertising and third-party services</h2>
+  <p>The app uses Google AdMob rewarded video ads. You can choose to watch an ad to unlock Auto Notes for the current game or to replenish hints after using the free hints. When ads are off, consent settings prevent ad requests, or an ad fails to load, these features remain available at no charge.</p>
+  <p>If AdMob interstitial ads are enabled, an ad may appear on the results screen after four completed Free Practice games. The count is stored on your device. You can start games, Daily puzzles, and Three-minute Challenges directly. The game screen has no bottom banner ads.</p>
+  <p>When AdMob is active, the Google Mobile Ads SDK may process ad requests, device or advertising identifiers, diagnostic data, and ad interaction data. Before requesting ads, the app uses Google's User Messaging Platform (UMP) to check and present applicable privacy choices by region. When Google requires those choices to be available, you can manage them under Ad Privacy Options in the app settings.</p>
+  <p>The leaderboard uses Firebase Anonymous Authentication and Cloud Firestore. The app retrieves the remote ad settings from GitHub Pages. These services use HTTPS. Background music and sound effects play locally and do not require microphone permission.</p>
+
+  <h2>3. Data sharing, retention, and deletion</h2>
+  <p>Local game progress and preferences remain on your device until you clear app data or uninstall the app. Turning off the cloud leaderboard stops future uploads and clears pending uploads. Local scores are kept. Scores already published and their associated anonymous Firebase data have no fixed automatic deletion date. They remain until a deletion request is processed or the leaderboard service ends.</p>
+  <p>To remove published scores or request deletion of associated cloud data, email the address below with your nickname, the date or dates you played, and the difficulty. We verify the records to avoid deleting another player's scores. Uninstalling the app or turning off leaderboard uploads does not automatically remove scores that were already public.</p>
+
+  <h2>4. Children and permissions</h2>
+  <p>The app does not request location, camera, microphone, or external storage permissions. Children should use the app with a parent or guardian.</p>
+  <h2>5. Policy changes</h2>
+  <p>If data handling, leaderboard or advertising services, or availability by region changes, we will update this page and its date. We will announce significant changes in an app update or in the store listing.</p>
+  <p class="contact"><strong>Questions, deletion requests, and contact</strong><br>Jack | <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a></p>
+</article>
+
+<article id="ja" lang="ja">
+  <h1>毎日数独｜プライバシーポリシー</h1>
+  <p>最終更新日：2026年12月10日</p>
+  <p class="contact"><strong>開発者・お問い合わせ</strong><br>開発者：Jack<br>メール：<a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a></p>
+
+  <h2>1. 取得するデータ</h2>
+  <p>毎日数独では、アカウントの作成や、氏名、メールアドレス、正確な位置情報の提供は不要です。ゲームの進行状況、設定、統計は端末に保存され、オフラインでのプレイや途中からの再開に使われます。</p>
+  <p>クラウドランキングは初期設定ではオフです。ランキング画面またはゲーム設定から有効にできます。有効にすると、Firebase の匿名認証により識別子が作成されます。公開のデイリーランキングには、ニックネーム、日付、難易度、ヒントなしでクリアした時間（秒）が表示されます。連続クリアランキングには、ニックネーム、連続クリア日数、クリアした問題数が表示されます。公開記録には Firebase 上でこの識別子が関連付けられます。登録時には、当日の保存済みヒントなし記録、未同期の記録、現在の連続クリア記録も同期されます。</p>
+
+  <h2>2. 広告と第三者サービス</h2>
+  <p>本アプリは Google AdMob のリワード動画広告を使用します。広告の視聴を選ぶと、プレイ中の問題で候補メモの一括入力を使えるようにしたり、無料分を使い切った後にヒントを追加したりできます。広告がオフの場合、同意設定により広告をリクエストできない場合、または広告の読み込みに失敗した場合も、これらの機能は無料で利用できます。</p>
+  <p>AdMob のインタースティシャル広告が有効な場合、練習モードで合計4局をクリアすると、結果画面に広告が表示されることがあります。回数は端末に保存されます。ゲーム開始時、デイリー問題、3分チャレンジはすぐにプレイでき、ゲーム画面下部にバナー広告は表示されません。</p>
+  <p>AdMob の利用時には、Google Mobile Ads SDK が広告リクエスト、端末識別子や広告識別子、診断データ、広告との操作に関するデータを処理することがあります。広告をリクエストする前に、Google User Messaging Platform（UMP）で地域ごとに適用されるプライバシー設定を確認・表示します。Google が設定の提供を求める場合は、アプリの広告プライバシー設定から変更できます。</p>
+  <p>ランキングには Firebase の匿名認証と Cloud Firestore を使用します。広告の遠隔設定は GitHub Pages から取得します。これらのサービスとの通信には HTTPS を使用します。BGM と効果音は端末内で再生され、マイク権限は不要です。</p>
+
+  <h2>3. データの共有、保存、削除</h2>
+  <p>ゲームの進行状況と設定は、アプリデータを消去するか、アプリをアンインストールするまで端末に保存されます。クラウドランキング登録をオフにすると、新たな送信が停止し、送信待ちの記録が消去されます。端末内の成績は保持されます。すでに公開された成績と関連する Firebase の匿名データに自動削除の期限はなく、削除のご依頼が処理されるか、ランキングサービスが終了するまで保存されます。</p>
+  <p>公開成績や関連するクラウドデータの削除をご希望の場合は、ニックネーム、プレイした日付、難易度を添えて下記のメールアドレスまでご連絡ください。他のプレイヤーの成績を誤って削除しないよう、対象記録を確認します。アンインストールやランキング登録の解除だけでは、公開済みの成績は自動的には削除されません。</p>
+
+  <h2>4. お子様と権限</h2>
+  <p>本アプリは、位置情報、カメラ、マイク、外部ストレージの権限を要求しません。お子様は保護者と一緒にご利用ください。</p>
+  <h2>5. ポリシーの変更</h2>
+  <p>データの取り扱い、ランキングや広告サービス、配信地域が変わった場合は、このページの内容と日付を更新します。重要な変更はアプリのアップデートまたはストア掲載情報でお知らせします。</p>
+  <p class="contact"><strong>お問い合わせ・削除のご依頼</strong><br>Jack｜<a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a></p>
+</article>
+
+<article id="ko" lang="ko">
+  <h1>매일 스도쿠 | 개인정보 처리방침</h1>
+  <p>최종 업데이트: 2026년 12월 10일</p>
+  <p class="contact"><strong>개발자 및 연락처</strong><br>개발자: Jack<br>이메일: <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a></p>
+
+  <h2>1. 수집하는 데이터</h2>
+  <p>매일 스도쿠는 계정 생성이나 이름, 이메일 주소, 정확한 위치 정보 제공을 요구하지 않습니다. 게임 진행 상황, 설정 및 통계는 오프라인으로 플레이하거나 이어서 진행할 수 있도록 기기에 저장됩니다.</p>
+  <p>클라우드 랭킹은 기본적으로 꺼져 있으며 랭킹 화면 또는 게임 설정에서 켤 수 있습니다. 기능을 켜면 Firebase 익명 인증으로 식별자가 생성됩니다. 공개 데일리 랭킹에는 닉네임, 날짜, 난이도 및 힌트 없이 완료한 시간(초)이, 연속 완료 랭킹에는 닉네임, 연속 완료 일수 및 완료한 문제 수가 표시됩니다. 공개 기록은 Firebase에서 이 식별자와 연결됩니다. 랭킹을 켤 때 당일 저장된 무힌트 기록, 동기화 대기 기록 및 현재 연속 완료 기록도 함께 동기화됩니다.</p>
+
+  <h2>2. 광고 및 제3자 서비스</h2>
+  <p>앱은 Google AdMob 보상형 동영상 광고를 사용합니다. 광고 시청을 선택하면 현재 게임의 후보 메모 자동 입력 기능을 잠금 해제하거나 무료 힌트를 모두 사용한 후 힌트를 추가할 수 있습니다. 광고가 꺼져 있거나, 동의 설정에 따라 광고를 요청할 수 없거나, 광고를 불러오지 못한 경우에도 해당 기능을 무료로 사용할 수 있습니다.</p>
+  <p>AdMob 전면 광고가 활성화된 경우 자유 연습에서 총 4개의 게임을 완료하면 결과 화면에 광고가 표시될 수 있습니다. 완료한 게임의 수는 기기에 저장됩니다. 게임 시작, 데일리 퍼즐 및 3분 챌린지는 바로 이용할 수 있으며 게임 화면 하단에는 배너 광고가 표시되지 않습니다.</p>
+  <p>AdMob이 활성화되면 Google Mobile Ads SDK는 광고 요청, 기기 또는 광고 식별자, 진단 데이터 및 광고 상호작용 데이터를 처리할 수 있습니다. 광고 요청 전에 Google User Messaging Platform(UMP)을 사용해 지역에 맞는 개인정보 보호 옵션을 확인하고 표시합니다. Google이 해당 옵션 제공을 요구하는 경우 앱 설정의 광고 개인정보 보호 옵션에서 조정할 수 있습니다.</p>
+  <p>랭킹에는 Firebase 익명 인증 및 Cloud Firestore를 사용합니다. 원격 광고 설정은 GitHub Pages에서 가져옵니다. 이 서비스와의 통신에는 HTTPS를 사용합니다. 배경 음악과 효과음은 기기에서 재생되며 마이크 권한이 필요하지 않습니다.</p>
+
+  <h2>3. 데이터 공유, 보관 및 삭제</h2>
+  <p>게임 진행 상황과 설정은 앱 데이터를 지우거나 앱을 삭제할 때까지 기기에 저장됩니다. 클라우드 랭킹 등록을 끄면 이후 업로드가 중단되고 업로드 대기 기록이 지워집니다. 기기의 성적은 유지됩니다. 이미 공개된 성적과 연결된 Firebase 익명 데이터는 자동 삭제 기한이 정해져 있지 않으며, 삭제 요청이 처리되거나 랭킹 서비스가 종료될 때까지 보관됩니다.</p>
+  <p>공개 성적이나 관련 클라우드 데이터의 삭제를 원하시면 닉네임, 플레이 날짜 및 난이도를 아래 이메일 주소로 보내 주세요. 다른 사용자의 기록이 삭제되지 않도록 해당 기록을 확인합니다. 앱을 삭제하거나 랭킹 등록을 꺼도 이미 공개된 성적은 자동으로 삭제되지 않습니다.</p>
+
+  <h2>4. 어린이 및 권한</h2>
+  <p>앱은 위치, 카메라, 마이크 또는 외부 저장소 권한을 요청하지 않습니다. 어린이는 부모 또는 보호자와 함께 이용해 주세요.</p>
+  <h2>5. 처리방침 변경</h2>
+  <p>데이터 처리 방식, 랭킹 또는 광고 서비스, 제공 지역이 변경되면 이 페이지의 날짜와 내용을 업데이트합니다. 중요한 변경 사항은 앱 업데이트 또는 스토어 정보로 안내합니다.</p>
+  <p class="contact"><strong>문의 및 삭제 요청</strong><br>Jack | <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a></p>
+</article>
+</main>
+<script>
+  (() => {
+    const sections = [...document.querySelectorAll('main article[lang]')];
+    const links = [...document.querySelectorAll('nav a[hreflang]')];
+    const browserLanguage = (navigator.language || 'en').split('-')[0];
+    const preferred = browserLanguage === 'zh' ? 'zh-Hant' : browserLanguage;
+    const defaultId = sections.some(section => section.id === preferred) ? preferred : 'en';
+    function showPolicy() {
+      const id = window.location.hash.slice(1);
+      const active = sections.find(section => section.id === id) ||
+        sections.find(section => section.id === defaultId);
+      for (const section of sections) section.hidden = section !== active;
+      for (const link of links) {
+        if (link.getAttribute('hreflang') === active.id) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      }
+      document.documentElement.lang = active.lang;
+      document.title = active.querySelector('h1').textContent;
+    }
+    window.addEventListener('hashchange', showPolicy);
+    showPolicy();
+  })();
+</script>
 </body>
 </html>
