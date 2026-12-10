@@ -2,7 +2,7 @@
   "schema_version": 1,
   "apps": {
     "com.jacklee.sudokudaily": {
-      "ads_enabled": true,
+      "ads_enabled": false,
       "interstitial_enabled": false,
       "rewarded_enabled": true,
       "disable_for_versions": [],
