@@ -1,14 +1,17 @@
 {
   "schema_version": 1,
   "apps": {
-    "com.dailygrid.sudoku": {
+    "com.jacklee.sudokudaily": {
       "ads_enabled": true,
-      "interstitial_enabled": true,
+      "interstitial_enabled": false,
       "rewarded_enabled": true,
-      "interstitial_cooldown_sec": 180,
       "disable_for_versions": [],
-      "interstitial_ad_unit_id": "ca-app-pub-6619703909423414/7598642504",
       "rewarded_ad_unit_id": "ca-app-pub-6619703909423414/2747313068"
+    },
+    "com.dailygrid.sudoku": {
+      "ads_enabled": false,
+      "interstitial_enabled": false,
+      "rewarded_enabled": false
     }
   }
 }
