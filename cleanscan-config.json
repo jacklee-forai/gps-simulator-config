@@ -1,0 +1,16 @@
+{
+  "schema_version": 2,
+  "apps": {
+    "com.jacklee.cleanscan": {
+      "ads_enabled": false,
+      "rewarded_enabled": true,
+      "free_uses_per_tool": 1,
+      "reward_minutes": 30,
+      "interstitial_enabled": false,
+      "interstitial_every_tasks": 3,
+      "interstitial_cooldown_minutes": 5,
+      "interstitial_daily_limit": 4,
+      "interstitial_first_day_free": false
+    }
+  }
+}
