@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09111f">
+  <title>紫微斗數：命盤、合盤與 AI 解讀｜Google Play 免費下載</title>
+  <meta name="description" content="不灌心靈雞湯的現代紫微解盤。免對方出生時辰也能測雙人合盤、2027 丁未流年預言、正緣死穴與命盤暗黑面。Android Google Play 免費下載。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="紫微斗數：命盤、合盤與 AI 解讀">
+  <meta property="og:description" content="免對方出生時辰也能測曖昧／伴侶／前任合盤，2027 流年預言、免費排盤與 AI 深度解讀。">
+  <meta property="og:url" content="https://jacklee-forai.github.io/gps-simulator-config/ziwei.html">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Crect width='1024' height='1024' rx='220' fill='%23152a43'/%3E%3Ccircle cx='512' cy='512' r='450' fill='%231d3653'/%3E%3Ccircle cx='512' cy='512' r='278' fill='none' stroke='%23d9bc80' stroke-width='18'/%3E%3Cpath d='M512 280 L566 458 L744 512 L566 566 L512 744 L458 566 L280 512 L458 458 Z' fill='%23d9bc80'/%3E%3Cpath d='M512 396 L539 485 L628 512 L539 539 L512 628 L485 539 L396 512 L485 485 Z' fill='%23fff0ca'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg-deep: #09111f;
+      --bg-card: #111f37;
+      --bg-card-top: #142542;
+      --gold: #d9bc80;
+      --gold-bright: #f2dfb3;
+      --gold-text: #121a28;
+      --text-main: #f6f1e6;
+      --text-sub: #c6d2e3;
+      --text-muted: #8fa1ba;
+      --border-gold: rgba(217, 188, 128, 0.35);
+      --border-soft: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background: radial-gradient(circle at 50% 0%, #193158 0%, #0d192d 42%, var(--bg-deep) 100%);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.55;
+    }
+
+    .wrap {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px 32px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: linear-gradient(165deg, var(--bg-card-top) 0%, var(--bg-card) 55%, #0b1526 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: 24px;
+      padding: 28px 22px 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .app-icon {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1.5px solid rgba(217, 188, 128, 0.55);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+      flex-shrink: 0;
+      background: #152a43;
+    }
+
+    .app-icon svg {
+      display: block;
+      width: 76px;
+      height: 76px;
+    }
+
+    .badge {
+      margin-top: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold);
+      background: rgba(217, 188, 128, 0.1);
+      color: var(--gold);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    h1 {
+      margin: 12px 0 6px;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--text-main);
+    }
+
+    .tagline {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-sub);
+    }
+
+    .features {
+      list-style: none;
+      margin: 20px 0;
+      padding: 14px 14px;
+      border-radius: 16px;
+      background: rgba(7, 14, 26, 0.55);
+      border: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--text-main);
+    }
+
+    .dot {
+      color: var(--gold);
+      font-size: 14px;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    .notice {
+      display: none;
+      margin: 0 0 16px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(217, 188, 128, 0.11);
+      border: 1px solid rgba(217, 188, 128, 0.42);
+      color: var(--gold-bright);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .notice.is-visible {
+      display: block;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #e7cc94 0%, #cda962 100%);
+      color: var(--gold-text);
+      box-shadow: 0 8px 22px rgba(217, 188, 128, 0.25);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--gold-bright);
+      border: 1px solid var(--border-gold);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text-sub);
+      border: 1px solid var(--border-soft);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .helper-box {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px dashed rgba(217, 188, 128, 0.35);
+      font-size: 12.5px;
+      color: var(--text-sub);
+      line-height: 1.55;
+    }
+
+    .helper-box.is-visible {
+      display: block;
+    }
+
+    .copy-toast {
+      margin-top: 8px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--gold);
+      min-height: 18px;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .copy-toast.is-visible {
+      opacity: 1;
+    }
+
+    .sub-link-wrap {
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    .sub-link {
+      color: var(--text-muted);
+      font-size: 12.5px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" aria-label="App download card">
+      <div class="header">
+        <div class="app-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="#152a43"/><circle cx="512" cy="512" r="450" fill="#1d3653"/><g transform=""><circle cx="512" cy="512" r="278" fill="none" stroke="#d9bc80" stroke-width="12"/>
+<circle cx="512" cy="512" r="228" fill="none" stroke="#d9bc80" stroke-opacity=".3" stroke-width="3"/>
+<path d="M512 280 L566 458 L744 512 L566 566 L512 744 L458 566 L280 512 L458 458 Z" fill="#d9bc80"/>
+<path d="M512 396 L539 485 L628 512 L539 539 L512 628 L485 539 L396 512 L485 485 Z" fill="#fff0ca"/>
+<circle cx="512.000" cy="170.000" r="13" fill="#d9bc80"/><circle cx="683.000" cy="215.819" r="7" fill="#d9bc80"/><circle cx="808.181" cy="341.000" r="7" fill="#d9bc80"/><circle cx="854.000" cy="512.000" r="13" fill="#d9bc80"/><circle cx="808.181" cy="683.000" r="7" fill="#d9bc80"/><circle cx="683.000" cy="808.181" r="7" fill="#d9bc80"/><circle cx="512.000" cy="854.000" r="13" fill="#d9bc80"/><circle cx="341.000" cy="808.181" r="7" fill="#d9bc80"/><circle cx="215.819" cy="683.000" r="7" fill="#d9bc80"/><circle cx="170.000" cy="512.000" r="13" fill="#d9bc80"/><circle cx="215.819" cy="341.000" r="7" fill="#d9bc80"/><circle cx="341.000" cy="215.819" r="7" fill="#d9bc80"/></g></svg>
+        </div>
+        <span class="badge" id="badge">PURPLE STAR · ANDROID 免費</span>
+        <h1 id="title">紫微斗數：命盤、合盤與 AI 解讀</h1>
+        <p class="tagline" id="tagline">不灌心靈雞湯的現代紫微解盤</p>
+      </div>
+
+      <ul class="features">
+        <li><span class="dot">✦</span><span id="feat1">免對方出生時辰・雙人關係合盤</span></li>
+        <li><span class="dot">✦</span><span id="feat2">2027 丁未流年預言・正緣死穴・暗黑面</span></li>
+        <li><span class="dot">✦</span><span id="feat3">免費排盤・看短片即可免費 AI 解盤</span></li>
+      </ul>
+
+      <div class="notice" id="ios-notice"></div>
+
+      <div class="actions">
+        <a id="primary-btn" class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.jacklee.ziwei" rel="noopener">
+          前往 Google Play 免費下載
+        </a>
+        <a id="secondary-btn" class="btn btn-secondary hidden" href="https://play.google.com/store/apps/details?id=com.jacklee.ziwei" rel="noopener">
+          直接喚起 Play 商店 App
+        </a>
+        <button id="copy-btn" type="button" class="btn btn-ghost hidden">
+          複製下載連結
+        </button>
+      </div>
+
+      <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
+
+      <div id="helper-box" class="helper-box"></div>
+
+      <div id="fallback-wrap" class="sub-link-wrap hidden">
+        <a id="fallback-link" class="sub-link" href="https://play.google.com/store/apps/details?id=com.jacklee.ziwei" rel="noopener">
+          若未自動開啟，點此開啟網頁版 Google Play
+        </a>
+      </div>
+
+      <footer>
+        <span>Google Play · com.jacklee.ziwei</span>
+        <a id="privacy-link" href="https://jacklee-forai.github.io/gps-simulator-config/ziwei-privacy-policy.html" rel="noopener">隱私權政策</a>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var PLAY_HTTPS = "https://play.google.com/store/apps/details?id=com.jacklee.ziwei";
+      var PLAY_LINE = "https://play.google.com/store/apps/details?id=com.jacklee.ziwei&openExternalBrowser=1";
+      var PLAY_INTENT = "intent://details?id=com.jacklee.ziwei#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(PLAY_HTTPS) + ";end";
+
+      var langRaw = (navigator.language || "zh-TW").toLowerCase();
+      var lang = langRaw.indexOf("ja") === 0 ? "ja" : (langRaw.indexOf("zh") === 0 ? "zh" : "en");
+
+      var copy = {
+        zh: {
+          docTitle: "紫微斗數：命盤、合盤與 AI 解讀｜Google Play 免費下載",
+          badge: "PURPLE STAR · ANDROID 免費",
+          title: "紫微斗數：命盤、合盤與 AI 解讀",
+          tagline: "不灌心靈雞湯的現代紫微解盤",
+          feat1: "免對方出生時辰・雙人關係合盤",
+          feat2: "2027 丁未流年預言・正緣死穴・暗黑面",
+          feat3: "免費排盤・看短片即可免費 AI 解盤",
+          btnPlayHttps: "前往 Google Play 免費下載",
+          btnPlayIntent: "直接喚起 Play 商店 App",
+          btnViewListing: "查看 Google Play 商店頁面",
+          btnCopy: "複製下載連結",
+          copied: "已複製 Google Play 連結，可貼到 Chrome 開啟",
+          copyFailed: "請長按上方按鈕或從網址列複製連結",
+          igTip: "若仍停在 IG 畫面，請點右上角「⋮」→「在外部瀏覽器開啟」即可直接安裝。",
+          inAppTip: "若無法自動開啟 Play 商店，請點右上角選單選擇「在外部瀏覽器開啟」，或先複製連結貼到 Chrome。",
+          lineTip: "若未自動跳轉，請點上方按鈕在外部瀏覽器開啟 Google Play。",
+          iosNotice: "目前僅提供 Android（Google Play）免費下載。你可以先查看商店介紹，或複製連結傳給 Android 手機。",
+          fallbackLink: "若未自動開啟，點此開啟網頁版 Google Play",
+          privacy: "隱私權政策"
+        },
+        en: {
+          docTitle: "Purple Star: Chinese Astrology | Free on Google Play",
+          badge: "PURPLE STAR · FREE ON ANDROID",
+          title: "Purple Star: Chinese Astrology",
+          tagline: "Grounded Zi Wei Dou Shu chart & AI readings",
+          feat1: "Love & Relationship Compatibility (No birth time needed)",
+          feat2: "2027 Life Forecast・Soulmate DNA・Shadow Self",
+          feat3: "Free birth chart・Unlock AI readings with a short video",
+          btnPlayHttps: "Get it Free on Google Play",
+          btnPlayIntent: "Open in Play Store App",
+          btnViewListing: "View Google Play Store Page",
+          btnCopy: "Copy Download Link",
+          copied: "Google Play link copied",
+          copyFailed: "Copy failed — please open in Chrome",
+          igTip: "Still inside Instagram? Tap '⋮' at the top right and select 'Open in external browser' to install.",
+          inAppTip: "If Google Play doesn't open, tap the top-right menu and choose 'Open in browser' or copy the link to Chrome.",
+          lineTip: "Tap the button above to open Google Play in your external browser.",
+          iosNotice: "Currently available on Android (Google Play) only. You can view the store page or copy the link for an Android device.",
+          fallbackLink: "Open Google Play web page",
+          privacy: "Privacy Policy"
+        },
+        ja: {
+          docTitle: "紫微斗数：命盤・相性・AI鑑定｜Google Play 無料",
+          badge: "PURPLE STAR · ANDROID 無料",
+          title: "紫微斗数：命盤・相性・AI鑑定",
+          tagline: "根拠に基づく現代の紫微斗数・AI鑑定アプリ",
+          feat1: "相手の出生時刻なしでもOK・二人相性鑑定",
+          feat2: "2027年運勢予報・恋愛DNA・深層傾向レポート",
+          feat3: "無料命盤作成・短い動画視聴でAI詳細鑑定が無料",
+          btnPlayHttps: "Google Play で無料入手",
+          btnPlayIntent: "Playストアアプリで開く",
+          btnViewListing: "Google Play ストアページを見る",
+          btnCopy: "ダウンロードリンクをコピー",
+          copied: "Google Play のリンクをコピーしました",
+          copyFailed: "コピーできませんでした。ブラウザで開いてください",
+          igTip: "Instagram内のまま開かない場合は、右上の「⋮」→「外部ブラウザで開く」からインストールできます。",
+          inAppTip: "Playストアが開かない場合は、右上メニューから「外部ブラウザで開く」またはChromeに貼り付けてください。",
+          lineTip: "上のボタンから外部ブラウザで Google Play を開けます。",
+          iosNotice: "現在は Android（Google Play）版のみ提供しています。ストアページの確認やリンクのコピーができます。",
+          fallbackLink: "Web版 Google Play を開く",
+          privacy: "プライバシーポリシー"
+        }
+      };
+
+      var t = copy[lang];
+      document.title = t.docTitle;
+      document.getElementById("badge").textContent = t.badge;
+      document.getElementById("title").textContent = t.title;
+      document.getElementById("tagline").textContent = t.tagline;
+      document.getElementById("feat1").textContent = t.feat1;
+      document.getElementById("feat2").textContent = t.feat2;
+      document.getElementById("feat3").textContent = t.feat3;
+      document.getElementById("privacy-link").textContent = t.privacy;
+      document.getElementById("fallback-link").textContent = t.fallbackLink;
+
+      var ua = navigator.userAgent || "";
+      var isAndroid = /Android/i.test(ua);
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+      var isIG = /Instagram|FBAN|FBAV|Barcelona/i.test(ua);
+      var isLine = /Line\//i.test(ua);
+      var isInApp = isIG || isLine || /MicroMessenger|TikTok|BytedanceWebview/i.test(ua);
+
+      var primaryBtn = document.getElementById("primary-btn");
+      var secondaryBtn = document.getElementById("secondary-btn");
+      var copyBtn = document.getElementById("copy-btn");
+      var helperBox = document.getElementById("helper-box");
+      var iosNotice = document.getElementById("ios-notice");
+      var fallbackWrap = document.getElementById("fallback-wrap");
+      var toast = document.getElementById("copy-toast");
+
+      function showCopyButton() {
+        copyBtn.textContent = t.btnCopy;
+        copyBtn.classList.remove("hidden");
+      }
+
+      copyBtn.addEventListener("click", function () {
+        function done(ok) {
+          toast.textContent = ok ? t.copied : t.copyFailed;
+          toast.classList.add("is-visible");
+          setTimeout(function () {
+            toast.classList.remove("is-visible");
+          }, 3000);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(PLAY_HTTPS).then(function () {
+            done(true);
+          }, function () {
+            fallbackCopy();
+          });
+        } else {
+          fallbackCopy();
+        }
+
+        function fallbackCopy() {
+          try {
+            var ta = document.createElement("textarea");
+            ta.value = PLAY_HTTPS;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            var ok = document.execCommand("copy");
+            document.body.removeChild(ta);
+            done(ok);
+          } catch (e) {
+            done(false);
+          }
+        }
+      });
+
+      if (isIOS) {
+        iosNotice.textContent = t.iosNotice;
+        iosNotice.classList.add("is-visible");
+        primaryBtn.textContent = t.btnViewListing;
+        primaryBtn.href = PLAY_HTTPS;
+        secondaryBtn.classList.add("hidden");
+        showCopyButton();
+      } else if (isAndroid && isLine) {
+        primaryBtn.textContent = t.btnPlayHttps;
+        primaryBtn.href = PLAY_LINE;
+        secondaryBtn.textContent = t.btnPlayIntent;
+        secondaryBtn.href = PLAY_INTENT;
+        secondaryBtn.classList.remove("hidden");
+        helperBox.textContent = t.lineTip;
+        helperBox.classList.add("is-visible");
+        showCopyButton();
+      } else if (isAndroid && isInApp) {
+        primaryBtn.textContent = t.btnPlayHttps;
+        primaryBtn.href = PLAY_HTTPS;
+        secondaryBtn.textContent = t.btnPlayIntent;
+        secondaryBtn.href = PLAY_INTENT;
+        secondaryBtn.classList.remove("hidden");
+        helperBox.textContent = isIG ? t.igTip : t.inAppTip;
+        helperBox.classList.add("is-visible");
+        showCopyButton();
+      } else if (isAndroid) {
+        primaryBtn.textContent = t.btnPlayHttps;
+        primaryBtn.href = PLAY_INTENT;
+        fallbackWrap.classList.remove("hidden");
+        fallbackWrap.querySelector("a").href = PLAY_HTTPS;
+        try {
+          if (!sessionStorage.getItem("ziwei_auto")) {
+            sessionStorage.setItem("ziwei_auto", "1");
+            setTimeout(function () {
+              window.location.href = PLAY_HTTPS;
+            }, 250);
+          }
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      } else {
+        primaryBtn.textContent = t.btnPlayHttps;
+        primaryBtn.href = PLAY_HTTPS;
+        showCopyButton();
+      }
+    })();
+  </script>
+</body>
+</html>
