@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "apps": {
+    "com.jacklee.screwlogic": {
+      "ads_enabled": false,
+      "interstitial_enabled": true,
+      "rewarded_enabled": true,
+      "interstitial_min_level": 6,
+      "interstitial_every_n_levels": 4,
+      "disable_for_versions": [],
+      "announcement_id": "",
+      "announcement_en": "",
+      "announcement_zh_tw": "",
+      "announcement_ja": "",
+      "privacy_policy_url": "https://jacklee-forai.github.io/gps-simulator-config/screwlogic-privacy-policy.html",
+      "interstitial_ad_unit_id": "",
+      "rewarded_ad_unit_id": ""
+    }
+  }
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Screw Logic: Offline Sort — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6efe3;
+      --card: #fffaf2;
+      --text: #2c1e12;
+      --muted: #6b5440;
+      --accent: #b86217;
+      --border: #dec6a4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141a20;
+        --card: #1d2630;
+        --text: #eef3f7;
+        --muted: #aab8c6;
+        --accent: #47b89c;
+        --border: #334556;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--card);
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    h1 { margin-top: 0; font-size: 1.45rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.35rem; color: var(--accent); }
+    .contact {
+      background: rgba(184, 98, 23, 0.08);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <nav>
+    <a href="#zh-hant">繁體中文</a>
+    <a href="#en">English</a>
+    <a href="#ja">日本語</a>
+  </nav>
+
+  <article id="zh-hant" lang="zh-Hant">
+    <h1>邏輯拆螺絲：純離線解謎｜隱私權政策</h1>
+    <p>最後更新日期：2026年12月14日</p>
+    <p class="contact"><strong>開發者與聯絡方式</strong><br>開發者：Jack<br>聯絡信箱：<a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a></p>
+
+    <h2>1. 不須登入與本機儲存</h2>
+    <p>《邏輯拆螺絲：純離線解謎》（Package ID：<code>com.jacklee.screwlogic</code>）免註冊帳號、免登入即可離線遊玩。我們不會向您收集姓名、電子郵件地址、通訊錄或精確地理位置。您的關卡進度、金幣餘額、已解鎖主題、音效／震動／色盲符號設定儲存在您裝置本機的 Jetpack DataStore 中。</p>
+
+    <h2>局內續玩、手動備份與選用診斷</h2>
+    <p>1.5.0 起，本機也會保存進行中的盤面、道具效果、撤銷歷史與結算紀錄。您可以在設定中匯出遊戲備份，或透過 Android 系統檔案選取器選擇要匯入的 JSON 檔案；匯入前會顯示取代存檔的確認。應用程式僅讀取您選定的備份，不要求廣泛儲存權限。Android 的系統備份／裝置轉移可能依您的裝置設定處理遊戲資料。</p>
+    <p>本機遊玩診斷預設關閉。開啟後，最多保存最近 300 筆事件，包含時間、版本、隨機局次識別碼、關卡／模式、操作／提示／卡關／廣告結果、步數、暫存峰值與資源數量；不新增姓名、位置或帳號資料。1.7.0 起，診斷紀錄另存於不參與 Android 系統備份／裝置轉移的目錄，也不納入一般遊戲備份；匯入備份不會改變本機的診斷開關。診斷資料不會由遊戲自動上傳，您可以主動透過系統分享介面匯出；關閉診斷會清除本機紀錄。您自行匯出到其他位置的檔案需在該位置另行刪除。</p>
+
+    <h2>2. 遠端設定、公平廣告與隱私同意管理（UMP）</h2>
+    <p>本遊戲僅在裝置連網且遠端設定允許時，才會初始化廣告服務：</p>
+    <ul>
+      <li><strong>遠端設定（GitHub Pages）</strong>：遊戲啟動時會透過 HTTPS 非同步讀取純文字設定檔（<code>screwlogic-config.json</code>），用於控制廣告開關、插頁廣告間隔與公告；離線或讀取失敗時沿用上次儲存的設定，沒有快取時採用預設值。</li>
+      <li><strong>Google AdMob 與 Liftoff Monetize (Vungle) 中介廣告</strong>：本遊戲<strong>絕不使用</strong>橫幅（Banner）與開屏（App Open）廣告。僅支援由玩家主動觸發的「獎勵廣告（Rewarded）」與低頻率「過關插頁廣告（Interstitial，前 5 關不出現，之後每 4 關最多 1 次，且當關看過獎勵廣告即跳過）」。在廣告啟用時，AdMob 與 Liftoff SDK 可能會處理廣告請求、廣告識別碼（Advertising ID）、IP 概略地區、效能診斷與廣告互動資料。</li>
+      <li><strong>Google UMP SDK</strong>：在請求廣告前，本遊戲會透過 Google User Messaging Platform (UMP) 依區域法規（如 GDPR / CCPA）提供同意或退出選項。若您的地區適用相關規範，可隨時於遊戲「設定 → 廣告隱私權設定」修改偏好。</li>
+    </ul>
+
+    <h2>3. 評分引導與權限說明</h2>
+    <p>遊戲僅在您於第 5 關與第 15 關純淨通關時，呼叫 Google Play 官方內建評分 API（In-App Review），不另收集個人資料。遊戲本體宣告 <code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code> 與用於可關閉觸覺回饋的 <code>VIBRATE</code>；隨附廣告 SDK 會在合併後的資訊清單另行宣告廣告識別／AdServices、喚醒鎖與元件權限。不使用相機、麥克風或裝置定位；手動備份透過系統選檔／分享介面處理，不要求廣泛儲存權限。所有遊戲音效均在裝置本機產生。</p>
+
+    <h2>4. 資料保留、刪除與兒少保護</h2>
+    <p>由於遊戲存檔皆位於您的裝置本機，您可隨時透過系統設定「清除應用程式資料」或移除應用程式來刪除所有本機進度。若家長或監護人對本隱私權政策有任何疑問，請來信上述信箱與我們聯繫。</p>
+  </article>
+
+  <article id="en" lang="en">
+    <h1>Screw Logic: Offline Sort — Privacy Policy</h1>
+    <p>Last Updated: December 14, 2026</p>
+    <p class="contact"><strong>Developer &amp; Contact</strong><br>Developer: Jack<br>Email: <a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a></p>
+
+    <h2>1. No Login &amp; Local Storage</h2>
+    <p><em>Screw Logic: Offline Sort</em> (<code>com.jacklee.screwlogic</code>) works 100% offline with no account creation or sign-in. We do not collect your name, email address, contacts, or precise location. Your level progress, coins, unlocked themes, and sound/haptic/colorblind preferences are stored locally on your device using Android Jetpack DataStore.</p>
+
+    <h2>Run Recovery, Manual Backups &amp; Optional Diagnostics</h2>
+    <p>From version 1.5.0, local saves also include the current board, tool effects, undo history, and settlement records. Settings lets you export a game backup or choose a JSON backup through the Android system document picker. Importing asks for confirmation before replacing the save. The app reads only your selected file and does not request broad storage access. Android system backup or device transfer may handle game data according to your device settings.</p>
+    <p>Local gameplay diagnostics are off by default. If enabled, the app keeps at most the latest 300 events, including timestamps, app version, random run identifiers, level/mode, actions, hints, deadlocks, ad outcomes, moves, peak buffer use, and resource balances. This adds no names, locations, or account information. From version 1.7.0, diagnostic logs are stored separately outside Android system backup and device transfer, and are omitted from normal game backups. Importing preserves the diagnostics choice on this device. The game does not automatically upload this log; you can export it with the system share sheet. Turning diagnostics off clears the local log. Files you export elsewhere must be deleted at their destination separately.</p>
+
+    <h2>2. Remote Config, Fair Advertising &amp; UMP Consent</h2>
+    <p>Network access is optional and never blocks gameplay:</p>
+    <ul>
+      <li><strong>Remote Config (GitHub Pages)</strong>: On startup, the app asynchronously fetches a lightweight JSON config file over HTTPS to check ad switches, interstitial spacing, and optional announcements. When offline or if a request fails, the game uses the last saved configuration or local defaults if none is available.</li>
+      <li><strong>Google AdMob &amp; Liftoff Monetize (Vungle) Mediation</strong>: The app strictly avoids banner and app-open ads. It supports only opt-in Rewarded ads and infrequent post-level Interstitial ads (disabled for Levels 1–5, and capped at most once per 4 clears thereafter—or skipped if you watched a rewarded ad in that level). When ads are active, AdMob and Liftoff SDKs may process ad requests, Advertising ID, coarse IP region, crash/diagnostic telemetry, and ad interaction events.</li>
+      <li><strong>Google UMP SDK</strong>: Before requesting ads, Google User Messaging Platform checks and presents regional privacy choices (such as GDPR/CCPA). Where required, you can reopen these preferences under <em>Settings → Ad Privacy Options</em>.</li>
+    </ul>
+
+    <h2>3. In-App Review &amp; Permissions</h2>
+    <p>The app may invoke Google Play's official In-App Review flow after clean clears on Level 5 and Level 15. The game itself declares <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, and <code>VIBRATE</code> for haptic feedback that can be disabled in settings. Bundled advertising SDKs additionally declare advertising identification/AdServices, wake-lock, and component permissions in the merged manifest. The game does not use camera, microphone, or device location. Manual backups use the system document picker and share sheet without broad storage access. Game audio effects are generated locally.</p>
+
+    <h2>4. Data Retention, Deletion &amp; Children</h2>
+    <p>All game progress stays on your device until you clear app storage or uninstall the app. Children should use the app with parental or guardian guidance. Contact the email above with any privacy questions.</p>
+  </article>
+
+  <article id="ja" lang="ja">
+    <h1>ロジックねじパズル：オフライン｜プライバシーポリシー</h1>
+    <p>最終更新日：2026年12月14日</p>
+    <p class="contact"><strong>開発者・お問い合わせ</strong><br>開発者：Jack<br>メール：<a href="mailto:a0980500032@gmail.com">a0980500032@gmail.com</a></p>
+
+    <h2>1. ログイン不要・端末内保存</h2>
+    <p>『ロジックねじパズル：オフライン』（<code>com.jacklee.screwlogic</code>）はアカウント作成やログイン不要で完全オフライン動作します。氏名・メールアドレス・位置情報などの個人情報は収集しません。進行状況・コイン・テーマ・設定はすべて端末内の Jetpack DataStore に保存されます。</p>
+
+    <h2>盤面の復元・手動バックアップ・任意の診断記録</h2>
+    <p>1.5.0 からは、途中の盤面、道具の効果、取り消し履歴とクリア報酬も端末内に保存します。設定からバックアップを書き出したり、Android のファイル選択画面で JSON を選んで読み込んだりできます。読み込み時はセーブの置き換えを確認します。選択されたファイルのみを読み取り、広範なストレージ権限は要求しません。Android のバックアップ・端末移行は端末設定に従います。</p>
+    <p>ローカル診断記録は初期設定では無効です。有効にすると直近 300 件までの時刻、バージョン、ランダムなプレイ識別子、レベル・モード、操作・ヒント・行き詰まり・広告結果、手数、最大一時保管数と残高を保存します。氏名・位置・アカウント情報は追加しません。1.7.0 から診断ログは Android のバックアップ・端末移行の対象外となる場所に分離し、通常のゲームバックアップにも含めません。インポートは端末の診断設定を変更しません。ゲームから自動送信せず、必要な場合に利用者が共有画面から書き出せます。無効にすると端末内の記録を消去します。書き出したファイルは保存先で別途削除してください。</p>
+
+    <h2>2. 遠隔設定・フェア広告・UMP同意管理</h2>
+    <ul>
+      <li><strong>遠隔設定（GitHub Pages）</strong>：起動時に HTTPS で軽量な設定 JSON を非同期取得し、広告スイッチや表示間隔、お知らせを確認します。取得できない場合は保存済みの設定を使用し、保存がない場合は初期値を使用します。</li>
+      <li><strong>Google AdMob および Liftoff Monetize (Vungle) メディエーション</strong>：バナー広告およびアプリ起動広告は一切表示しません。任意視聴のリワード広告と、低頻度のインタースティシャル広告（レベル1〜5は非表示、以降は4クリアにつき最大1回、同レベル内でリワード視聴時はスキップ）のみに対応しています。広告が有効な場合、AdMob・Liftoff SDK が広告リクエスト、広告ID、診断データ、広告操作情報を処理することがあります。</li>
+      <li><strong>Google UMP SDK</strong>：広告リクエスト前に Google User Messaging Platform により地域別の同意設定（GDPR／CCPA等）を確認します。該当地域では「設定 → 広告のプライバシー設定」から変更できます。</li>
+    </ul>
+
+    <h2>3. アプリ内レビューと権限</h2>
+    <p>レベル5およびレベル15の自力クリア時に Google Play 公式のアプリ内レビュー API を呼び出す場合があります。ゲーム本体は <code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code> と、設定で無効にできる触覚フィードバック用の <code>VIBRATE</code> を宣言します。同梱の広告 SDK は、統合マニフェストに広告識別・AdServices、ウェイクロック、コンポーネントの権限を追加します。カメラ・マイク・端末の位置情報は使用しません。バックアップはシステムのファイル選択・共有画面を使い、広範なストレージ権限は要求しません。</p>
+
+    <h2>4. データの削除・お問い合わせ</h2>
+    <p>端末内の進行データはアプリデータ消去またはアンインストールでいつでも削除できます。ご質問は上記メールアドレスまでご連絡ください。</p>
+  </article>
+</main>
+</body>
+</html>
