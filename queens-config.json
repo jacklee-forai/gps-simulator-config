@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "apps": {
+    "com.queenslogic.app": {
+      "ads_enabled": false,
+      "banner_enabled": false,
+      "interstitial_enabled": true,
+      "rewarded_enabled": true,
+      "interstitial_min_level": 4,
+      "interstitial_every_n_levels": 3,
+      "interstitial_min_interval_seconds": 180,
+      "past_daily_reward_enabled": true,
+      "disable_for_versions": [],
+      "announcement_id": "",
+      "announcement_en": "",
+      "announcement_zh_tw": "",
+      "announcement_ja": "",
+      "announcement_ko": "",
+      "privacy_policy_url": "https://jacklee-forai.github.io/gps-simulator-config/queens-privacy-policy.html",
+      "banner_ad_unit_id": "",
+      "interstitial_ad_unit_id": "ca-app-pub-6619703909423414/4001623365",
+      "rewarded_ad_unit_id": "ca-app-pub-6619703909423414/2688541698"
+    }
+  }
+}
