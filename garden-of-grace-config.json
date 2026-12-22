@@ -1,0 +1,8 @@
+{
+ "enabled":false,
+ "rewardedEnabled":false,
+ "interstitialEnabled":false,
+ "dailyRewardLimit":3,
+ "rewardAmount":1,
+ "maintenanceMode":false
+}
