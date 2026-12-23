@@ -1,8 +1,11 @@
 {
- "enabled":false,
- "rewardedEnabled":false,
- "interstitialEnabled":false,
- "dailyRewardLimit":3,
- "rewardAmount":1,
- "maintenanceMode":false
+  "enabled": false,
+  "rewardedEnabled": false,
+  "interstitialEnabled": false,
+  "dailyRewardLimit": 3,
+  "rewardAmount": 1,
+  "maintenanceMode": false,
+  "gardenRewardEnabled": true,
+  "cardRewardEnabled": false,
+  "configVersion": 1
 }
