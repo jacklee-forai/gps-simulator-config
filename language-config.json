@@ -1,8 +1,10 @@
 {
-  "environment": "production",
-  "ads_enabled": true,
-  "rewarded_ads_enabled": true,
-  "banner_ads_enabled": true,
-  "app_open_ads_enabled": true,
-  "minimum_version_code": 0
+  "minimum_version_code": 0,
+  "shopee_vip": {
+    "enabled": true,
+    "url": "https://shopee.tw/m/shopeevip",
+    "monthly_override": {},
+    "eve_text": "明天是預定活動日，記得查看 VIP 10 蝦幣優惠",
+    "day_text": "今天是預定活動日，查看 VIP 10 蝦幣優惠"
+  }
 }
