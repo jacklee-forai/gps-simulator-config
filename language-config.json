@@ -1,4 +1,10 @@
 {
+  "environment": "production",
+  "ads_enabled": true,
+  "app_open_ads_enabled": true,
+  "banner_ads_enabled": true,
+  "rewarded_ads_enabled": false,
+  "app_open_wait_ms": 5000,
   "minimum_version_code": 0,
   "shopee_vip": {
     "enabled": true,
