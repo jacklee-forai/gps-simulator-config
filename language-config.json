@@ -9,7 +9,9 @@
   "shopee_vip": {
     "enabled": true,
     "url": "https://shopee.tw/m/shopeevip",
-    "monthly_override": {},
+    "monthly_override": {
+  "2027-01": [1, 11, 18, 25]
+},
     "eve_text": "明天是預定活動日，記得查看 VIP 10 蝦幣優惠",
     "day_text": "今天是預定活動日，查看 VIP 10 蝦幣優惠"
   }
