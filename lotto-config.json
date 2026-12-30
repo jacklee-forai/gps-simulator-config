@@ -1,4 +1,7 @@
 {
-  "latestVersionCode": 10,
-  "minimumVersionCode": 10
+  "latestVersionCode": 140,
+  "minimumVersionCode": 10,
+  "adsEnabled": true,
+  "fourEntryAdsEnabled": true,
+  "fourGenerationAdsEnabled": true
 }
